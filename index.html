@@ -1,0 +1,1090 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Airwheel — Smart Rideable Luggage | SE3S X, SE3SXD, SE3SL+, SE3T, SQ3S</title>
+<meta name="description" content="Airwheel smart rideable luggage: SE3S X and SE3SXD 20-inch rideable cabin cases, SE3SL+, SE3SL, SE3S, SE3miniT, SE3T 48 L family case, SQ3S and SQ3 kids ride-on suitcases and the 73.26 Wh spare battery. Detachable battery, APP control, TSA lock. Published Airwheel specifications, no prices." />
+<meta name="theme-color" content="#07070A" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Airwheel — Smart Rideable Luggage" />
+<meta property="og:description" content="A 20-inch cabin suitcase you can ride: 9.9 km/h, 6.6 kg, detachable 73.26 Wh battery, APP control and TSA lock. Explore the full Airwheel range." />
+<meta property="og:image" content="https://kuaileweilv183-cyber.github.io/airwheel-se3sx/assets/se3sx-hero.png" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" />
+<style>
+  :root{
+    --bg:#07070A;
+    --bg-2:#0C0C11;
+    --bg-3:#121218;
+    --line:rgba(255,255,255,.10);
+    --line-soft:rgba(255,255,255,.06);
+    --ink:#F4F5F7;
+    --muted:#9A9EA8;
+    --muted-2:#6E727C;
+    --acc:#D8FF3E;
+    --acc-deep:#B9E600;
+    --silver-1:#FFFFFF;
+    --silver-2:#C9CDD4;
+    --silver-3:#8A9099;
+    --radius:20px;
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-weight:400;line-height:1.6;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  ::selection{background:var(--acc);color:#0A0A0A}
+
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px}
+  .mono{font-family:"Space Grotesk",Inter,sans-serif;font-feature-settings:"tnum"}
+
+  /* ---------- type ---------- */
+  h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;letter-spacing:-.02em;margin:0;line-height:1.06}
+  .eyebrow{
+    font-family:"Space Grotesk",Inter,sans-serif;
+    font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);
+    display:flex;align-items:center;gap:10px;font-weight:500;
+  }
+  .eyebrow::before{content:"";width:22px;height:1px;background:var(--acc);opacity:.8}
+  .lede{color:var(--muted);font-size:15.5px;font-weight:300;max-width:52ch}
+  .sec-head{display:flex;flex-direction:column;gap:14px;margin-bottom:34px}
+  .sec-head h2{font-size:clamp(28px,7vw,46px)}
+  .kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted-2)}
+
+  /* ---------- header ---------- */
+  header{
+    position:fixed;inset:0 0 auto 0;z-index:60;
+    backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    background:linear-gradient(180deg,rgba(7,7,10,.92),rgba(7,7,10,.55) 70%,rgba(7,7,10,0));
+    transition:background .3s ease,border-color .3s ease;
+    border-bottom:1px solid transparent;
+  }
+  header.solid{background:rgba(7,7,10,.92);border-bottom-color:var(--line-soft)}
+  .bar{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+  .brand{display:flex;align-items:center;gap:11px;min-width:0}
+  .brand .logo{height:19px;width:auto;display:block;flex:0 0 auto}
+  .brand .sub{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted-2);white-space:nowrap}
+  .nav{display:none;gap:26px;font-size:13px;color:var(--muted)}
+  .nav a{transition:color .2s}
+  .nav a:hover{color:var(--ink)}
+  .pill{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    padding:10px 16px;border-radius:999px;font-size:12.5px;font-weight:500;
+    background:var(--acc);color:#0A0A0A;border:1px solid var(--acc);
+    transition:transform .18s ease,box-shadow .25s ease,background .2s;
+    white-space:nowrap;
+  }
+  .pill:hover{transform:translateY(-1px);box-shadow:0 10px 30px -12px rgba(216,255,62,.6)}
+  .pill.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+  .pill.ghost:hover{border-color:rgba(255,255,255,.3);box-shadow:none}
+  @media(min-width:900px){
+    .nav{display:flex}
+    .bar{height:72px}
+    .brand .logo{height:22px}
+  }
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;padding-top:60px;overflow:hidden;isolation:isolate}
+  .hero::before{
+    content:"";position:absolute;z-index:-1;left:50%;top:38%;width:min(1200px,150vw);aspect-ratio:1;
+    transform:translate(-50%,-50%);
+    background:radial-gradient(circle,rgba(216,255,62,.16),rgba(120,255,120,0) 46%,rgba(0,0,0,0) 62%);
+    filter:blur(10px);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+    background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+    background-size:64px 64px;
+    -webkit-mask-image:radial-gradient(ellipse 70% 55% at 50% 30%,#000 10%,transparent 72%);
+    mask-image:radial-gradient(ellipse 70% 55% at 50% 30%,#000 10%,transparent 72%);
+    opacity:.5;
+  }
+  .hero-top{padding:26px 0 0}
+  .hero h1{
+    margin:16px 0 0;
+    font-size:clamp(52px,17vw,132px);font-weight:700;letter-spacing:-.045em;line-height:.88;
+    background:linear-gradient(180deg,#fff 8%,#D8DCE3 42%,#82888F 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero h1 .x{
+    color:transparent;background:linear-gradient(180deg,#EAFF9A,var(--acc-deep));
+    -webkit-background-clip:text;background-clip:text;
+  }
+  .hero .tag{
+    margin:16px 0 0;font-family:"Space Grotesk",Inter,sans-serif;font-weight:500;
+    font-size:clamp(15px,4.2vw,21px);letter-spacing:.13em;text-transform:uppercase;color:#D9DDE4;
+  }
+  .hero .tag em{font-style:normal;color:var(--acc)}
+  .hero-copy{margin:14px 0 0;max-width:44ch;color:var(--muted);font-size:14.5px;font-weight:300}
+
+  .stage{position:relative;margin:6px -20px 0;padding:0 0 8px;text-align:center}
+  .stage img{
+    width:auto;max-width:min(560px,82vw);max-height:52vh;margin:0 auto;filter:drop-shadow(0 40px 60px rgba(0,0,0,.85)) drop-shadow(0 0 34px rgba(216,255,62,.12));
+    animation:float 7s ease-in-out infinite;
+  }
+  .stage .floor{
+    position:absolute;left:50%;bottom:18px;transform:translateX(-50%);
+    width:min(430px,72vw);height:60px;border-radius:50%;
+    background:radial-gradient(ellipse,rgba(216,255,62,.22),rgba(216,255,62,.05) 45%,transparent 70%);
+    filter:blur(8px);
+  }
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+  @media(prefers-reduced-motion:reduce){.stage img{animation:none}}
+
+  .hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0}
+  .hero-cta .pill{padding:14px 22px;font-size:13.5px}
+  .awards{
+    margin:22px 0 0;display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+    font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-2);
+  }
+  .awards b{color:var(--ink);font-weight:600;letter-spacing:.1em}
+
+  .stats{
+    display:grid;grid-template-columns:repeat(2,1fr);gap:1px;margin:28px 0 0;
+    background:var(--line-soft);border:1px solid var(--line-soft);border-radius:16px;overflow:hidden;
+  }
+  .stat{background:rgba(12,12,17,.9);padding:16px 14px}
+  .stat .n{font-family:"Space Grotesk",Inter,sans-serif;font-size:24px;font-weight:600;letter-spacing:-.02em}
+  .stat .n span{font-size:12px;color:var(--muted);letter-spacing:.04em;margin-left:3px}
+  .stat .l{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted-2);margin-top:4px}
+  @media(min-width:760px){
+    .hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:20px;align-items:center;min-height:calc(100svh - 60px)}
+    .hero h1{font-size:clamp(64px,10vw,132px)}
+    .stage{margin:0}
+    .stage img{width:auto;max-width:min(660px,45vw);max-height:76vh}
+    .stats{grid-template-columns:repeat(4,1fr)}
+    .hero-copy{font-size:16px}
+    .hero-cta{margin-top:24px}
+  }
+
+  /* ---------- sections ---------- */
+  section{position:relative}
+  .band{padding:60px 0}
+  .band.tight{padding:44px 0}
+  @media(min-width:900px){.band{padding:86px 0}.band.tight{padding:60px 0}}
+  .hr{height:1px;background:linear-gradient(90deg,transparent,var(--line),transparent)}
+
+  /* features */
+  .features{display:grid;gap:12px;grid-template-columns:1fr}
+  .fcard{
+    position:relative;padding:22px 20px 20px;border:1px solid var(--line-soft);border-radius:var(--radius);
+    background:linear-gradient(180deg,rgba(20,20,26,.9),rgba(10,10,14,.9));
+    overflow:hidden;transition:border-color .25s ease,transform .25s ease;
+  }
+  .fcard:hover{border-color:rgba(216,255,62,.3);transform:translateY(-2px)}
+  .fcard .ico{width:34px;height:34px;color:var(--acc);margin-bottom:14px}
+  .fcard h3{font-size:17px;margin-bottom:6px}
+  .fcard p{margin:0;color:var(--muted);font-size:13.5px;font-weight:300}
+  .fcard .num{
+    position:absolute;top:14px;right:18px;font-family:"Space Grotesk",Inter,sans-serif;
+    font-size:11px;letter-spacing:.18em;color:var(--muted-2);
+  }
+  @media(min-width:700px){.features{grid-template-columns:1fr 1fr}}
+  @media(min-width:1040px){.features{grid-template-columns:repeat(3,1fr)}.fcard.tall{grid-row:span 2}}
+  .fcard.cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 20px}
+  .fcard.cta p{margin:0}
+  @media(min-width:700px){.fcard.cta{grid-column:1/-1}}
+
+  /* editorial */
+  .editorial{display:grid;gap:0;border-radius:24px;overflow:hidden;border:1px solid var(--line-soft);background:var(--bg-2)}
+  .editorial .pic{position:relative;aspect-ratio:4/5;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse at 50% 48%,rgba(216,255,62,.15),rgba(12,12,17,.92) 55%,#0A0A0E 78%)}
+  .editorial .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:50% 50%;padding:24px;filter:drop-shadow(0 34px 54px rgba(0,0,0,.85)) drop-shadow(0 0 30px rgba(216,255,62,.12))}
+  .editorial .pic::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 50%,transparent 62%,rgba(7,7,10,.42) 100%)}
+  .editorial .txt{padding:26px 22px 30px}
+  .editorial h2{font-size:clamp(26px,6.4vw,38px);margin:12px 0 12px}
+  .editorial p{color:var(--muted);font-size:14.5px;font-weight:300;margin:0 0 12px}
+  .editorial .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+  .chip{
+    font-size:11.5px;letter-spacing:.06em;padding:7px 11px;border-radius:999px;
+    border:1px solid var(--line);color:#C9CDD4;background:rgba(255,255,255,.02)
+  }
+  @media(min-width:860px){
+    .editorial{grid-template-columns:1fr 1fr}
+    .editorial .pic{aspect-ratio:auto;min-height:560px;order:2}
+    .editorial .txt{padding:52px 46px;align-self:center;order:1}
+  }
+
+  /* video */
+  .video-shell{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line-soft);background:#000;background-image:radial-gradient(ellipse at 50% 45%,rgba(216,255,62,.12),rgba(10,10,14,0) 62%)}
+  .video-frame{position:relative;aspect-ratio:4/5;width:100%}
+  @media(min-width:780px){.video-frame{aspect-ratio:16/9}}
+  .video-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:50% 46%;padding:16px 12px 46px;filter:drop-shadow(0 30px 44px rgba(0,0,0,.85))}
+  .video-frame .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,7,10,0) 45%,rgba(7,7,10,.72) 100%)}
+  .play{
+    position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+    width:78px;height:78px;border-radius:50%;border:1px solid rgba(216,255,62,.55);
+    background:rgba(216,255,62,.12);backdrop-filter:blur(6px);
+    display:grid;place-items:center;cursor:pointer;transition:transform .2s,background .2s;
+  }
+  .play:hover{transform:translate(-50%,-50%) scale(1.06);background:rgba(216,255,62,.22)}
+  .play svg{width:22px;height:22px;fill:var(--acc);margin-left:4px}
+  .video-meta{position:absolute;left:20px;right:20px;bottom:18px;display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+  .video-meta .t{font-family:"Space Grotesk",Inter,sans-serif;font-size:15px;letter-spacing:.02em}
+  .video-meta .s{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  .video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+  /* models */
+  .model{
+    display:grid;gap:0;border-top:1px solid var(--line-soft);padding:34px 0;
+  }
+  .model:first-of-type{border-top:0;padding-top:6px}
+  .model .visual{position:relative;display:grid;place-items:center;padding:22px 0 10px;isolation:isolate;min-height:240px}
+  .model .visual::before{
+    content:"";position:absolute;z-index:-1;width:78%;aspect-ratio:1;border-radius:50%;
+    background:radial-gradient(circle,rgba(216,255,62,.14),rgba(216,255,62,.03) 48%,transparent 68%);
+    filter:blur(6px);
+  }
+  .model .visual img{max-height:320px;width:auto;max-width:88%;filter:drop-shadow(0 26px 34px rgba(0,0,0,.8))}
+  .model .visual .badge{
+    position:absolute;top:14px;left:0;z-index:1;font-family:"Space Grotesk",Inter,sans-serif;
+    font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc);
+    border:1px solid rgba(216,255,62,.35);border-radius:999px;padding:5px 10px;background:rgba(7,7,10,.72)
+  }
+  .model .body h3{font-size:clamp(24px,6vw,32px);margin:22px 0 4px;letter-spacing:-.015em}
+  .model .body .one{color:#D5D8DE;font-size:14px;font-weight:300;margin:0 0 16px}
+  .spec{display:grid;grid-template-columns:1fr;gap:0;border-top:1px solid var(--line-soft);margin:0}
+  .spec div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line-soft);font-size:13px}
+  .spec dt{color:var(--muted-2);letter-spacing:.02em;margin:0;flex:0 0 auto}
+  .spec dd{margin:0;text-align:right;color:#E8EAEE;font-weight:400}
+  .model .cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;align-items:center}
+  .model .cta-row .wa{
+    display:inline-flex;align-items:center;gap:9px;padding:12px 18px;border-radius:999px;
+    background:#25D366;color:#062412;font-weight:600;font-size:13px;
+    transition:transform .18s ease,box-shadow .25s ease;
+  }
+  .model .cta-row .wa:hover{transform:translateY(-1px);box-shadow:0 12px 28px -14px rgba(37,211,102,.8)}
+  .model .cta-row .wa svg{width:16px;height:16px;fill:currentColor;flex:0 0 16px}
+  .model .cta-row .hint{font-size:11.5px;color:var(--muted-2);letter-spacing:.04em}
+  @media(min-width:900px){
+    .model{grid-template-columns:.95fr 1fr;gap:40px;align-items:center;padding:44px 0}
+    .model .visual img{max-height:400px}
+    .model .body h3{font-size:34px;margin-top:10px}
+  }
+
+  /* compare */
+  .scroll-x{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line-soft);border-radius:18px;background:rgba(12,12,17,.7)}
+  table{border-collapse:collapse;width:100%;min-width:900px;font-size:12.5px}
+  th,td{padding:13px 14px;text-align:left;border-bottom:1px solid var(--line-soft);white-space:nowrap}
+  thead th{
+    position:sticky;top:0;background:#0E0E13;font-family:"Space Grotesk",Inter,sans-serif;
+    font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:500;
+  }
+  tbody th{font-weight:500;color:#E8EAEE;font-family:"Space Grotesk",Inter,sans-serif;font-size:13px}
+  tbody tr:hover td{background:rgba(216,255,62,.03)}
+  td.hl{color:var(--acc)}
+  .swipe-hint{display:flex;align-items:center;gap:8px;margin:10px 0 0;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-2)}
+  .swipe-hint svg{width:14px;height:14px;stroke:var(--muted-2);fill:none;stroke-width:1.6}
+
+  /* catalogue */
+  .cat{
+    display:grid;gap:0;border-radius:24px;overflow:hidden;border:1px solid var(--line-soft);
+    background:linear-gradient(135deg,rgba(20,20,26,.95),rgba(9,9,13,.95));
+  }
+  .cat .cover{position:relative;display:flex;align-items:center;justify-content:center;min-height:300px;padding:22px 16px 48px;overflow:hidden;background:radial-gradient(ellipse at 50% 46%,rgba(216,255,62,.13),rgba(10,10,14,1) 64%)}
+  .cat .cover img{width:auto;height:auto;max-width:100%;max-height:420px;object-fit:contain;object-position:50% 50%;filter:drop-shadow(0 26px 38px rgba(0,0,0,.85))}
+  .cat .cover .stamp{
+    position:absolute;left:16px;bottom:14px;font-family:"Space Grotesk",Inter,sans-serif;
+    font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--acc);
+    background:rgba(7,7,10,.78);border:1px solid rgba(216,255,62,.3);border-radius:999px;
+    padding:6px 11px;backdrop-filter:blur(6px);
+  }
+  .cat .txt{padding:28px 22px 30px}
+  .cat h2{font-size:clamp(24px,6vw,34px);margin:12px 0 10px}
+  .cat p{color:var(--muted);font-size:14px;font-weight:300;margin:0 0 16px}
+  .cat ul{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:7px}
+  .cat li{display:flex;gap:9px;align-items:flex-start;font-size:13px;color:#D5D8DE}
+  .cat li::before{content:"";flex:0 0 6px;width:6px;height:6px;border-radius:50%;background:var(--acc);margin-top:7px}
+  .cat .meta{font-family:"Space Grotesk",Inter,sans-serif;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted-2);margin:0 0 18px}
+  .cat .btns{display:flex;flex-direction:column;gap:10px}
+  .cat .btns .pill{justify-content:center}
+  @media(min-width:860px){
+    .cat{grid-template-columns:.9fr 1.1fr}
+    .cat .cover{min-height:460px}
+    .cat .cover img{max-height:430px}
+    .cat .txt{padding:44px 44px;align-self:center}
+    .cat .btns{flex-direction:row;flex-wrap:wrap}
+  }
+
+  /* contact */
+  .contact{
+    display:grid;gap:26px;border-radius:24px;border:1px solid rgba(216,255,62,.18);
+    background:
+      radial-gradient(120% 120% at 0% 0%,rgba(216,255,62,.10),transparent 55%),
+      linear-gradient(180deg,rgba(16,16,21,.96),rgba(8,8,11,.98));
+    padding:30px 22px;
+  }
+  .contact .role{font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--acc)}
+  .contact .name{font-family:"Space Grotesk",Inter,sans-serif;font-size:clamp(26px,7vw,38px);font-weight:600;margin:8px 0 4px;letter-spacing:-.02em}
+  .contact .co{color:var(--muted);font-size:13.5px;margin:0 0 22px}
+  .cgrid{display:grid;gap:8px;grid-template-columns:1fr}
+  .crow{
+    display:flex;align-items:center;gap:13px;padding:14px 15px;border-radius:14px;
+    border:1px solid var(--line-soft);background:rgba(255,255,255,.02);
+    transition:border-color .2s ease,background .2s ease;
+  }
+  .crow:hover{border-color:rgba(216,255,62,.35);background:rgba(216,255,62,.04)}
+  .crow .ci{width:34px;height:34px;flex:0 0 34px;border-radius:10px;display:grid;place-items:center;background:rgba(216,255,62,.10);color:var(--acc)}
+  .crow .ci svg{width:16px;height:16px}
+  .crow .k{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted-2)}
+  .crow .v{font-size:14px;color:#EDEFF2}
+  .crow.wa-line{border-color:rgba(37,211,102,.4);background:rgba(37,211,102,.08)}
+  .crow.wa-line .ci{background:rgba(37,211,102,.16);color:#25D366}
+  .qr-row{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .qrcard{
+    display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;
+    padding:16px 10px 14px;border-radius:14px;border:1px solid var(--line-soft);background:rgba(255,255,255,.02);
+    transition:border-color .2s ease,background .2s ease,transform .2s ease;
+  }
+  .qrcard:hover{transform:translateY(-1px)}
+  .qrcard .qr-box{width:118px;height:118px;flex:0 0 auto;border-radius:12px;background:#fff;padding:5px;box-shadow:0 10px 26px -14px rgba(0,0,0,.9)}
+  .qrcard .qr-box img{width:100%;height:100%;display:block}
+  .qrcard .k{display:block;font-size:10px;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
+  .qrcard .v{display:block;font-family:"Space Grotesk",Inter,sans-serif;font-size:13.5px;font-weight:600;color:var(--ink);margin:4px 0 2px}
+  .qrcard .qr-hint{display:block;font-size:10.5px;letter-spacing:.06em;color:var(--muted-2)}
+  .qrcard.wa-qr{border-color:rgba(37,211,102,.45);background:linear-gradient(180deg,rgba(37,211,102,.12),rgba(37,211,102,.03))}
+  .qrcard.wa-qr:hover{border-color:rgba(37,211,102,.8)}
+  .qrcard.wa-qr .k{color:#25D366}
+  .qrcard.wx-qr{border-color:rgba(7,193,96,.45);background:linear-gradient(180deg,rgba(7,193,96,.13),rgba(7,193,96,.03))}
+  .qrcard.wx-qr:hover{border-color:rgba(7,193,96,.8)}
+  .qrcard.wx-qr .k{color:#4CE07F}
+  @media(min-width:760px){
+    .qrcard{flex-direction:row;text-align:left;padding:16px 18px;gap:14px}
+    .qrcard .qr-box{width:104px;height:104px}
+  }
+  @media(min-width:760px){
+    .contact{grid-template-columns:.85fr 1.15fr;gap:40px;padding:46px 44px}
+    .cgrid{grid-template-columns:1fr 1fr}
+  }
+
+  footer{padding:34px 0 46px;border-top:1px solid var(--line-soft);margin-top:10px}
+  footer .frow{display:flex;flex-direction:column;gap:10px;justify-content:space-between;color:var(--muted-2);font-size:11.5px}
+  footer .flogo{height:15px;width:auto;display:block;opacity:.92;flex:0 0 auto;align-self:flex-start}
+  @media(min-width:760px){footer .frow{flex-direction:row;align-items:center}footer .flogo{align-self:center}}
+
+  .sticky-wa{
+    position:fixed;right:16px;bottom:16px;z-index:70;width:54px;height:54px;border-radius:50%;
+    background:#25D366;display:grid;place-items:center;box-shadow:0 12px 30px -10px rgba(37,211,102,.7);
+    transition:transform .2s ease;
+  }
+  .sticky-wa:hover{transform:scale(1.06)}
+  .sticky-wa svg{width:26px;height:26px;fill:#062412}
+  @media(min-width:900px){.sticky-wa{display:none}}
+
+  /* reveal */
+  .rv{opacity:1;transform:none}
+  .rv.in{opacity:1;transform:none}
+  .hero-copy,.hero .tag,.hero h1,.hero .eyebrow,.hero-cta,.awards,.stage img{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+  .hero .tag{animation-delay:.05s}.hero-copy{animation-delay:.12s}.hero-cta{animation-delay:.18s}.awards{animation-delay:.24s}
+  @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+  @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+
+<header id="hdr">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Airwheel home">
+      <img class="logo" src="./assets/logo-white.png" alt="Airwheel" width="746" height="133" />
+      <span class="sub">Smart Rideable Luggage</span>
+    </a>
+    <nav class="nav">
+      <a href="#features">Features</a>
+      <a href="#film">Film</a>
+      <a href="#models">Models</a>
+      <a href="#compare">Compare</a>
+      <a href="#catalogue">Catalogue</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="pill" href="https://wa.me/8618915830230?text=Hello%20Airwheel%2C%20I%20would%20like%20to%20know%20more%20about%20your%20smart%20rideable%20luggage." target="_blank" rel="noopener">Inquire on WhatsApp</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-top">
+          <p class="eyebrow">Changzhou Airwheel Technology</p>
+          <h1>SE3S<span class="x"> X</span></h1>
+          <p class="tag">Smart Rideable <em>Luggage</em></p>
+          <p class="hero-copy">A 20-inch cabin suitcase that you can ride. Electric telescopic front wheel, 9.9 km/h of assisted movement, APP-level control and an airline-friendly detachable battery — built for long terminals and tight transfers.</p>
+          <div class="hero-cta">
+            <a class="pill" href="#models">Explore the range</a>
+            <a class="pill ghost" href="#film">Watch the film</a>
+          </div>
+          <p class="awards"><b>36</b> international design awards since 2023</p>
+        </div>
+
+        <div class="stage">
+          <span class="floor" aria-hidden="true"></span>
+          <img src="./assets/se3sx-hero.png" alt="Airwheel SE3S X smart rideable suitcase in silver with neon yellow wheel rings" width="1199" height="1546" />
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><div class="n mono">9.9<span>km/h</span></div><div class="l">Ride speed</div></div>
+        <div class="stat"><div class="n mono">6.6<span>kg</span></div><div class="l">Unit weight</div></div>
+        <div class="stat"><div class="n mono">20<span>inch</span></div><div class="l">Cabin size</div></div>
+        <div class="stat"><div class="n mono">95<span>kg</span></div><div class="l">Max load</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURES ============ -->
+  <section class="band" id="features">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <p class="kicker">Why it moves differently</p>
+        <h2>Six details that change<br />the walk to the gate.</h2>
+        <p class="lede">Everything around one idea: the suitcase should carry the journey, not the traveller.</p>
+      </div>
+
+      <div class="features">
+        <article class="fcard rv">
+          <span class="num mono">01</span>
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M6 14V8h6l3 4h3v2"/><path d="M9 8 7 5"/></svg>
+          <h3>Ride, don&#x27;t drag</h3>
+          <p>Press once and the motorised front wheel extends by 180 mm, widening the wheelbase for a stable ride up to 9.9 km/h. Release to brake; press both grips to reverse.</p>
+        </article>
+
+        <article class="fcard rv">
+          <span class="num mono">02</span>
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5"/><path d="M20 15v5h-5"/><path d="M4 4l6 6"/><path d="M20 20l-6-6"/></svg>
+          <h3>One-touch auto extension</h3>
+          <p>On the SE3SXD the whole riding structure unfolds itself — motor, handlebar and wheelbase — from a single press or a tap in the APP.</p>
+        </article>
+
+        <article class="fcard rv">
+          <span class="num mono">03</span>
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="7" width="14" height="14" rx="2.5"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M9 12v4M15 12v4"/></svg>
+          <h3>Cabin-size 20 inch</h3>
+          <p>530 × 360 × 236 mm with roughly 20 L of usable space. Sized to board as hand luggage on most carriers — always confirm with your airline before flying.</p>
+        </article>
+
+        <article class="fcard rv">
+          <span class="num mono">04</span>
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="15" height="9" rx="2"/><path d="M21 11v3"/><path d="M7 11v3M11 11v3"/></svg>
+          <h3>Detachable 73.26 Wh battery</h3>
+          <p>Modular lithium pack with a self-locking compartment — remove it in seconds at security, carry it on board, and use it as a power bank through the USB port.</p>
+        </article>
+
+        <article class="fcard rv">
+          <span class="num mono">05</span>
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 5h2"/><path d="M9.5 17.5h5"/></svg>
+          <h3>APP control, stepless speed</h3>
+          <p>Pair over Bluetooth to set any limit between 0.1 and 9.9 km/h, extend the wheel remotely, read live speed and battery, and tune the ambient light across 8 colours and 9 effects.</p>
+        </article>
+
+        <article class="fcard rv">
+          <span class="num mono">06</span>
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15" r="1.2"/></svg>
+          <h3>TSA lock + Apple Find My</h3>
+          <p>An integrated TSA combination lock clears customs inspection, USB charging keeps your phone alive, and Apple Find My shows the case on a map if it ever slips out of sight.</p>
+        </article>
+
+        <article class="fcard cta rv" style="background:linear-gradient(180deg,rgba(216,255,62,.10),rgba(10,10,14,.9));border-color:rgba(216,255,62,.22)">
+          <div>
+            <p class="kicker" style="color:rgba(216,255,62,.8)">SE3S X · flagship</p>
+            <h3 style="font-size:22px;margin:8px 0 0">Want the full spec sheet for this model?</h3>
+          </div>
+          <a class="pill" href="https://wa.me/8618915830230?text=Hello%20Airwheel%2C%20please%20send%20me%20the%20full%20specification%20sheet%20for%20the%20SE3S%20X." target="_blank" rel="noopener">Request SE3S X specs</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EDITORIAL ============ -->
+  <section class="band tight">
+    <div class="wrap">
+      <div class="editorial rv">
+        <div class="pic">
+          <img src="./assets/se3sx-hero.png" alt="Airwheel SE3S X smart rideable suitcase in silver with neon yellow wheel rings" />
+        </div>
+        <div class="txt">
+          <p class="eyebrow">From dragging to riding</p>
+          <h2>The last hundred metres should not be the hardest part.</h2>
+          <p>Airport piers, rail transfer corridors, hotel lobbies — the distance between check-in and the gate is where a trip wears you down. Airwheel turns the suitcase itself into the vehicle.</p>
+          <p>More than a decade of work on rideable luggage, a patented one-piece aviation-grade aluminium frame, and a control system reduced to two grips: right to accelerate, left to brake, both to reverse.</p>
+          <div class="tags">
+            <span class="chip">Patented frame</span>
+            <span class="chip">180 mm wheelbase extension</span>
+            <span class="chip">TSA compliant</span>
+            <span class="chip">UN38.3 battery</span>
+            <span class="chip">Cabin-size 20 inch</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VIDEO ============ -->
+  <section class="band" id="film">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <p class="kicker">Product film</p>
+        <h2>See it ridden.</h2>
+        <p class="lede">A 15-second short film of the SE3S X — the riding structure unfolds, the ride begins, and the details do the rest.</p>
+      </div>
+
+      <div class="video-shell rv" id="videoShell">
+        <div class="video-frame" id="videoFrame">
+          <img src="./assets/se3sx-hero.png" alt="Airwheel SE3S X smart rideable suitcase in silver with neon yellow wheel rings" />
+          <span class="veil"></span>
+          <button class="play" id="playBtn" aria-label="Play the Airwheel SE3S X product film">
+            <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+          </button>
+          <div class="video-meta">
+            <div>
+              <div class="s">Airwheel official</div>
+              <div class="t">SE3S X — Smart Rideable Luggage</div>
+            </div>
+            <div class="s">15-second film</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MODELS ============ -->
+  <section class="band" id="models">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <p class="kicker">Model range</p>
+        <h2>Nine models.<br />One way to travel.</h2>
+        <p class="lede">From the SE3S X flagship and the self-extending SE3SXD to the 48 L SE3T family case, two kids' ride-ons and the spare pack that keeps them all moving. Specifications are the published Airwheel figures.</p>
+      </div>
+
+      <!-- SE3S X -->
+      <article class="model rv" id="m-se3sx">
+        <div class="visual">
+          <span class="badge">Flagship</span>
+          <img src="./assets/se3sx-hero.png" alt="Airwheel SE3S X smart rideable suitcase in silver with neon yellow wheel rings" />
+        </div>
+        <div class="body">
+          <h3>SE3S X</h3>
+          <p class="one">A full-size rideable cabin case that weighs just 6.6 kg — 9.9 km/h, stepless APP speed control, Apple Find My.</p>
+          <dl class="spec">
+            <div><dt>Format</dt><dd>20″ carry-on · rideable</dd></div>
+            <div><dt>Dimensions</dt><dd>530 × 360 × 236 mm</dd></div>
+            <div><dt>Capacity</dt><dd>≈ 20 L</dd></div>
+            <div><dt>Weight</dt><dd>≈ 6.6 kg</dd></div>
+            <div><dt>Max load</dt><dd>95 kg</dd></div>
+            <div><dt>Top speed</dt><dd>9.9 km/h</dd></div>
+            <div><dt>Wheelbase extension</dt><dd>180 mm</dd></div>
+            <div><dt>Frame / shell</dt><dd>Aviation-grade magnesium-aluminium · ABS+PC</dd></div>
+            <div><dt>Battery</dt><dd>73.26 Wh · 3C certified · detachable</dd></div>
+            <div><dt>Lock</dt><dd>TSA combination</dd></div>
+            <div><dt>APP</dt><dd>iOS / Android / HarmonyOS · 0.1–9.9 km/h stepless</dd></div>
+            <div><dt>Tracking</dt><dd>Apple Find My</dd></div>
+          </dl>
+          <div class="cta-row">
+            <a class="wa" href="https://wa.me/8618915830230?text=Hello%20Airwheel%2C%20I%20am%20interested%20in%20the%20SE3S%20X%20smart%20rideable%20luggage.%20Please%20send%20me%20the%20quotation%2C%20MOQ%20and%20lead%20time." target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.4A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.8.8.8-2.7-.2-.3A8 8 0 1 1 12 20zm4.6-5.9c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.6-.7c.1-.2.1-.3 0-.5l-.7-1.7c-.2-.4-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.6 2.7.6a2.7 2.7 0 0 0 1.8-1.3c.2-.5.2-1 .1-1.1z"/></svg>
+              Inquire about SE3S X
+            </a>
+            <span class="hint">Opens WhatsApp with your message ready</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- SE3SXD -->
+      <article class="model rv" id="m-se3sxd">
+        <div class="visual">
+          <span class="badge">AI Flagship</span>
+          <img src="./assets/se3sxd.png" alt="Airwheel SE3SXD AI rideable suitcase in silver with automatic telescopic handle" />
+        </div>
+        <div class="body">
+          <h3>SE3SXD</h3>
+          <p class="one">The AI flagship. One touch and the riding structure unfolds itself — motor, handlebar and wheelbase in a single motion.</p>
+          <dl class="spec">
+            <div><dt>Format</dt><dd>20″ carry-on · AI rideable</dd></div>
+            <div><dt>Dimensions</dt><dd>530 × 360 × 236 mm</dd></div>
+            <div><dt>Capacity</dt><dd>20 L</dd></div>
+            <div><dt>Weight</dt><dd>≈ 6.8 kg</dd></div>
+            <div><dt>Max load</dt><dd>95 kg</dd></div>
+            <div><dt>Top speed</dt><dd>9.9 km/h</dd></div>
+            <div><dt>Range</dt><dd>up to 10 km</dd></div>
+            <div><dt>Extension</dt><dd>One-touch fully automatic · also via APP</dd></div>
+            <div><dt>Wheelbase extension</dt><dd>180 mm</dd></div>
+            <div><dt>Motor / wheels</dt><dd>Brushless · 5.2″ motor wheel + 4″ × 2 rear</dd></div>
+            <div><dt>Frame / shell</dt><dd>Aerospace-grade aluminium alloy · PC + ABS</dd></div>
+            <div><dt>Battery</dt><dd>73.26 Wh · 3C certified · detachable · ≈2.5 h</dd></div>
+            <div><dt>Lock</dt><dd>TSA combination</dd></div>
+            <div><dt>APP</dt><dd>Remote extension · stepless speed · 8 colours / 9 effects</dd></div>
+            <div><dt>Tracking</dt><dd>Apple Find My · external USB output</dd></div>
+          </dl>
+          <div class="cta-row">
+            <a class="wa" href="https://wa.me/8618915830230?text=Hello%20Airwheel%2C%20I%20am%20interested%20in%20the%20SE3SXD%20AI%20rideable%20suitcase.%20Please%20send%20me%20the%20quotation%2C%20MOQ%20and%20lead%20time." target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.4A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.8.8.8-2.7-.2-.3A8 8 0 1 1 12 20zm4.6-5.9c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.6-.7c.1-.2.1-.3 0-.5l-.7-1.7c-.2-.4-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.6 2.7.6a2.7 2.7 0 0 0 1.8-1.3c.2-.5.2-1 .1-1.1z"/></svg>
+              Inquire about SE3SXD
+            </a>
+            <span class="hint">Opens WhatsApp with your message ready</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- SE3SL+ -->
+      <article class="model rv" id="m-se3slp">
+        <div class="visual">
+          <span class="badge">Lightweight</span>
+          <img src="./assets/se3sl-plus.png" alt="Airwheel SE3SL+ rideable cabin suitcase in silver" />
+        </div>
+        <div class="body">
+          <h3>SE3SL+</h3>
+          <p class="one">A lightweight full-size rideable cabin case — 6.6 kg, one-touch extension and Apple Find My.</p>
+          <dl class="spec">
+            <div><dt>Format</dt><dd>20″ carry-on · rideable</dd></div>
+            <div><dt>Dimensions</dt><dd>530 × 360 × 236 mm</dd></div>
+            <div><dt>Capacity</dt><dd>20 L</dd></div>
+            <div><dt>Weight</dt><dd>≈ 6.6 kg (excluding power bank)</dd></div>
+            <div><dt>Max load</dt><dd>95 kg</dd></div>
+            <div><dt>Top speed</dt><dd>9.9 km/h</dd></div>
+            <div><dt>Motor / wheels</dt><dd>230 W · 5.2″ motor wheel · 4″ × 2 rear wheels</dd></div>
+            <div><dt>Battery</dt><dd>73.26 Wh · 37 V · removable · ≈2 h</dd></div>
+            <div><dt>Frame / shell</dt><dd>Reinforced aluminium alloy · ABS + PC</dd></div>
+            <div><dt>Lock</dt><dd>TSA combination</dd></div>
+            <div><dt>USB output</dt><dd>5 V</dd></div>
+            <div><dt>APP</dt><dd>One-touch / remote extension · stepless speed · 9 light effects</dd></div>
+            <div><dt>Tracking</dt><dd>Apple Find My</dd></div>
+            <div><dt>Climb / temp.</dt><dd>≈ 6° · −10 °C to 40 °C</dd></div>
+          </dl>
+          <div class="cta-row">
+            <a class="wa" href="https://wa.me/8618915830230?text=Hello%20Airwheel%2C%20I%20am%20interested%20in%20the%20SE3SL%2B%20smart%20rideable%20luggage.%20Please%20send%20me%20the%20quotation%2C%20MOQ%20and%20lead%20time." target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.4A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.8.8.8-2.7-.2-.3A8 8 0 1 1 12 20zm4.6-5.9c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.6-.7c.1-.2.1-.3 0-.5l-.7-1.7c-.2-.4-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.6 2.7.6a2.7 2.7 0 0 0 1.8-1.3c.2-.5.2-1 .1-1.1z"/></svg>
+              Inquire about SE3SL+
+            </a>
+            <span class="hint">Opens WhatsApp with your message ready</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- SE3SL -->
+      <article class="model rv" id="m-se3sl">
+        <div class="visual">
+          <span class="badge">New</span>
+          <img src="./assets/se3sl.png" alt="Airwheel SE3SL rideable suitcase in metallic silver" />
+        </div>
+        <div class="body">
+          <h3>SE3SL</h3>
+          <p class="one">The same 20-inch rideable format at 6.8 kg, with electric extension, cruise control and nine lighting effects.</p>
+          <dl class="spec">
+            <div><dt>Format</dt><dd>20″ carry-on · rideable</dd></div>
+            <div><dt>Dimensions</dt><dd>530 × 360 × 236 mm</dd></div>
+            <div><dt>Capacity</dt><dd>20 L</dd></div>
+            <div><dt>Weight</dt><dd>≈ 6.8 kg (excluding power bank)</dd></div>
+            <div><dt>Max load</dt><dd>95 kg</dd></div>
+            <div><dt>Top speed</dt><dd>9.9 km/h</dd></div>
+            <div><dt>Motor / wheels</dt><dd>230 W · 5.2″ motor wheel · 4″ × 2 rear wheels</dd></div>
+            <div><dt>Battery</dt><dd>73.26 Wh · 37 V · removable · ≈2 h</dd></div>
+            <div><dt>Frame / shell</dt><dd>Reinforced aluminium alloy · ABS + PC</dd></div>
+            <div><dt>Lock</dt><dd>TSA combination</dd></div>
+            <div><dt>USB output</dt><dd>5 V</dd></div>
+            <div><dt>APP</dt><dd>Remote extension · stepless speed · 9 light effects · cruise control</dd></div>
+            <div><dt>Climb / temp.</dt><dd>≈ 6° · −10 °C to 40 °C</dd></div>
+          </dl>
+          <div class="cta-row">
+            <a class="wa" href="https://wa.me/8618915830230?text=Hello%20Airwheel%2C%20I%20am%20interested%20in%20the%20SE3SL%20smart%20rideable%20luggage.%20Please%20send%20me%20the%20quotation%2C%20MOQ%20and%20lead%20time." target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.4A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.8.8.8-2.7-.2-.3A8 8 0 1 1 12 20zm4.6-5.9c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.6-.7c.1-.2.1-.3 0-.5l-.7-1.7c-.2-.4-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.6 2.7.6a2.7 2.7 0 0 0 1.8-1.3c.2-.5.2-1 .1-1.1z"/></svg>
+              Inquire about SE3SL
+            </a>
+            <span class="hint">Opens WhatsApp with your message ready</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- SE3S -->
+      <article class="model rv" id="m-se3s">
+        <div class="visual">
+          <span class="badge">Classic</span>
+          <img src="./assets/se3s.png" alt="Airwheel SE3S smart rideable suitcase in silver" />
+        </div>
+        <div class="body">
+          <h3>SE3S</h3>
+          <p class="one">The original full-size rideable cabin case — 13 km/h, 110 kg load, 20 L of packing space.</p>
+          <dl class="spec">
+            <div><dt>Format</dt><dd>20″ carry-on · rideable</dd></div>
+            <div><dt>Dimensions</dt><dd>550 × 360 × 240 mm</dd></div>
+            <div><dt>Capacity</dt><dd>20 L</dd></div>
+            <div><dt>Weight</dt><dd>≈ 8.1 kg (excluding power bank)</dd></div>
+            <div><dt>Max load</dt><dd>110 kg</dd></div>
+            <div><dt>Top speed</dt><dd>13 km/h</dd></div>
+            <div><dt>Range</dt><dd>up to 10 km</dd></div>
+            <div><dt>Motor / wheels</dt><dd>250 W · 5.5″ motor wheel · 5″ × 2 rear wheels</dd></div>
+            <div><dt>Battery</dt><dd>73.26 Wh · 37 V · removable · ≈2 h</dd></div>
+            <div><dt>Lock</dt><dd>TSA combination</dd></div>
+            <div><dt>USB output</dt><dd>5 V</dd></div>
+            <div><dt>APP</dt><dd>Airwheel APP · speed control · RGB logo light</dd></div>
+            <div><dt>Climb / temp.</dt><dd>≈ 6° · −10 °C to 40 °C</dd></div>
+          </dl>
+          <div class="cta-row">
+            <a class="wa" href="https://wa.me/8618915830230?text=Hello%20Airwheel%2C%20I%20am%20interested%20in%20the%20SE3S%20smart%20rideable%20luggage.%20Please%20send%20me%20the%20quotation%2C%20MOQ%20and%20lead%20time." target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.4A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.8.8.8-2.7-.2-.3A8 8 0 1 1 12 20zm4.6-5.9c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.6-.7c.1-.2.1-.3 0-.5l-.7-1.7c-.2-.4-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.6 2.7.6a2.7 2.7 0 0 0 1.8-1.3c.2-.5.2-1 .1-1.1z"/></svg>
+              Inquire about SE3S
+            </a>
+            <span class="hint">Opens WhatsApp with your message ready</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- SE3miniT -->
+      <article class="model rv" id="m-se3minit">
+        <div class="visual">
+          <span class="badge">Compact</span>
+          <img src="./assets/se3minit.png" alt="Airwheel SE3miniT compact rideable suitcase in silver" />
+        </div>
+        <div class="body">
+          <h3>SE3miniT</h3>
+          <p class="one">26 L of packing space, 8 km/h of assist and a telescopic bar that lets you pull it like a normal case.</p>
+          <dl class="spec">
+            <div><dt>Format</dt><dd>20″ carry-on · rideable</dd></div>
+            <div><dt>Dimensions</dt><dd>385 × 250 × 575 mm folded · 760 mm extended</dd></div>
+            <div><dt>Capacity</dt><dd>26 L</dd></div>
+            <div><dt>Weight</dt><dd>6 kg (without battery)</dd></div>
+            <div><dt>Max load</dt><dd>110 kg</dd></div>
+            <div><dt>Top speed</dt><dd>8 km/h</dd></div>
+            <div><dt>Range</dt><dd>up to 8 km</dd></div>
+            <div><dt>Battery</dt><dd>73.26 Wh · removable power bank</dd></div>
+            <div><dt>Motor</dt><dd>100 W</dd></div>
+            <div><dt>Wheels</dt><dd>4″ solid</dd></div>
+            <div><dt>Lock</dt><dd>TSA combination</dd></div>
+            <div><dt>APP</dt><dd>3 speed levels · RGB ambient light</dd></div>
+          </dl>
+          <div class="cta-row">
+            <a class="wa" href="https://wa.me/8618915830230?text=Hello%20Airwheel%2C%20I%20am%20interested%20in%20the%20SE3miniT%20compact%20rideable%20luggage.%20Please%20send%20me%20the%20quotation%2C%20MOQ%20and%20lead%20time." target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.4A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.8.8.8-2.7-.2-.3A8 8 0 1 1 12 20zm4.6-5.9c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.6-.7c.1-.2.1-.3 0-.5l-.7-1.7c-.2-.4-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.6 2.7.6a2.7 2.7 0 0 0 1.8-1.3c.2-.5.2-1 .1-1.1z"/></svg>
+              Inquire about SE3miniT
+            </a>
+            <span class="hint">Opens WhatsApp with your message ready</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- SE3T -->
+      <article class="model rv" id="m-se3t">
+        <div class="visual">
+          <span class="badge">Family</span>
+          <img src="./assets/se3t.png" alt="Airwheel SE3T extended rideable suitcase in silver, 48 litres" />
+        </div>
+        <div class="body">
+          <h3>SE3T</h3>
+          <p class="one">An extended 48 L body built for two riders — parent and child — with 13 km/h and a 110 kg load.</p>
+          <dl class="spec">
+            <div><dt>Format</dt><dd>48 L extended body · up to two riders</dd></div>
+            <div><dt>Dimensions</dt><dd>520 × 270 × 605 mm</dd></div>
+            <div><dt>Capacity</dt><dd>48 L</dd></div>
+            <div><dt>Weight</dt><dd>9 kg (excluding power bank)</dd></div>
+            <div><dt>Max load</dt><dd>110 kg</dd></div>
+            <div><dt>Top speed</dt><dd>13 km/h</dd></div>
+            <div><dt>Motor / wheels</dt><dd>250 W · 5.5″ motor wheel · 6″ × 2 rear wheels</dd></div>
+            <div><dt>Battery</dt><dd>73.26 Wh · 37 V · removable · ≈ 2 h charge</dd></div>
+            <div><dt>Frame / shell</dt><dd>Aluminium alloy frame · PC + ABS shell</dd></div>
+            <div><dt>Lock</dt><dd>TSA combination</dd></div>
+            <div><dt>USB output</dt><dd>5 V</dd></div>
+            <div><dt>APP</dt><dd>Airwheel APP 3.0 · cruise control · custom routes · anti-loss alarm</dd></div>
+            <div><dt>Lighting</dt><dd>7 colours · 3 effects ambient light</dd></div>
+            <div><dt>Climb / temp.</dt><dd>≈ 6° · −10 °C to 40 °C</dd></div>
+          </dl>
+          <div class="cta-row">
+            <a class="wa" href="https://wa.me/8618915830230?text=Hello%20Airwheel%2C%20I%20am%20interested%20in%20the%20SE3T%2048%20L%20rideable%20suitcase.%20Please%20send%20me%20the%20quotation%2C%20MOQ%20and%20lead%20time." target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.4A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.8.8.8-2.7-.2-.3A8 8 0 1 1 12 20zm4.6-5.9c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.6-.7c.1-.2.1-.3 0-.5l-.7-1.7c-.2-.4-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.6 2.7.6a2.7 2.7 0 0 0 1.8-1.3c.2-.5.2-1 .1-1.1z"/></svg>
+              Inquire about SE3T
+            </a>
+            <span class="hint">Opens WhatsApp with your message ready</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- SQ3S -->
+      <article class="model rv" id="m-sq3s">
+        <div class="visual">
+          <span class="badge">Kids · New</span>
+          <img src="./assets/sq3s.png" alt="Airwheel SQ3S kids ride-on suitcase in pink with handle raised" />
+        </div>
+        <div class="body">
+          <h3>SQ3S</h3>
+          <p class="one">The new 20 L kids&#x27; ride-on: 6.5 km/h, a patent smart handle, Bluetooth music and LED mood lighting.</p>
+          <dl class="spec">
+            <div><dt>Format</dt><dd>Kids ride-on · from 3 years</dd></div>
+            <div><dt>Dimensions</dt><dd>422 × 235 × 475 mm</dd></div>
+            <div><dt>Capacity</dt><dd>20 L</dd></div>
+            <div><dt>Weight</dt><dd>≈ 4.8 kg (excluding power bank)</dd></div>
+            <div><dt>Max load</dt><dd>40 kg</dd></div>
+            <div><dt>Top speed</dt><dd>6.5 km/h</dd></div>
+            <div><dt>Battery</dt><dd>51.8 Wh · 25.9 V · detachable · 3C certified</dd></div>
+            <div><dt>Motor</dt><dd>50 W</dd></div>
+            <div><dt>Wheels</dt><dd>3.5″ × 2 rear + 3.5″ motor wheel · flashing LEDs</dd></div>
+            <div><dt>Shell</dt><dd>PC + ABS</dd></div>
+            <div><dt>Control</dt><dd>Left grip brake · right grip accelerate · both to reverse</dd></div>
+            <div><dt>Audio / light</dt><dd>Bluetooth speaker · TF card · 3-mode LED ambient light</dd></div>
+            <div><dt>Climb / temp.</dt><dd>≈ 3° · −10 °C to 40 °C</dd></div>
+            <div><dt>Colours</dt><dd>Pink / Blue</dd></div>
+          </dl>
+          <div class="cta-row">
+            <a class="wa" href="https://wa.me/8618915830230?text=Hello%20Airwheel%2C%20I%20am%20interested%20in%20the%20SQ3S%20kids%20ride-on%20suitcase.%20Please%20send%20me%20the%20quotation%2C%20MOQ%20and%20lead%20time." target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.4A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.8.8.8-2.7-.2-.3A8 8 0 1 1 12 20zm4.6-5.9c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.6-.7c.1-.2.1-.3 0-.5l-.7-1.7c-.2-.4-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.6 2.7.6a2.7 2.7 0 0 0 1.8-1.3c.2-.5.2-1 .1-1.1z"/></svg>
+              Inquire about SQ3S
+            </a>
+            <span class="hint">Opens WhatsApp with your message ready</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- SQ3 -->
+      <article class="model rv" id="m-sq3">
+        <div class="visual">
+          <span class="badge">Kids</span>
+          <img src="./assets/sq3.png" alt="Airwheel SQ3 kids ride-on suitcase in blue with cartoon sticker" />
+        </div>
+        <div class="body">
+          <h3>SQ3</h3>
+          <p class="one">A 15 L ride-on for young travellers — 5 km/h, playful cartoon shell, Bluetooth songs and DIY stickers.</p>
+          <dl class="spec">
+            <div><dt>Format</dt><dd>Kids ride-on · supervised</dd></div>
+            <div><dt>Dimensions</dt><dd>465 × 265 × 420 mm · 536 mm extended</dd></div>
+            <div><dt>Capacity</dt><dd>15 L</dd></div>
+            <div><dt>Weight</dt><dd>4.5 kg (without battery)</dd></div>
+            <div><dt>Max load</dt><dd>40 kg (one child)</dd></div>
+            <div><dt>Top speed</dt><dd>5 km/h</dd></div>
+            <div><dt>Battery</dt><dd>51.8 Wh LiFePO4 · 25.6 V · detachable</dd></div>
+            <div><dt>Motor</dt><dd>50 W</dd></div>
+            <div><dt>Wheels</dt><dd>3.5″</dd></div>
+            <div><dt>Audio</dt><dd>Bluetooth speaker + TF card</dd></div>
+            <div><dt>Colours</dt><dd>Pink / Blue / White</dd></div>
+            <div><dt>Age</dt><dd>3–10 years, adult supervision required</dd></div>
+          </dl>
+          <div class="cta-row">
+            <a class="wa" href="https://wa.me/8618915830230?text=Hello%20Airwheel%2C%20I%20am%20interested%20in%20the%20SQ3%20kids%20ride-on%20suitcase.%20Please%20send%20me%20the%20quotation%2C%20MOQ%20and%20lead%20time." target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.4A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.8.8.8-2.7-.2-.3A8 8 0 1 1 12 20zm4.6-5.9c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.6-.7c.1-.2.1-.3 0-.5l-.7-1.7c-.2-.4-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.6 2.7.6a2.7 2.7 0 0 0 1.8-1.3c.2-.5.2-1 .1-1.1z"/></svg>
+              Inquire about SQ3
+            </a>
+            <span class="hint">Opens WhatsApp with your message ready</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Spare battery -->
+      <article class="model rv" id="m-battery">
+        <div class="visual">
+          <span class="badge">Accessory</span>
+          <img src="./assets/spare-battery.png" alt="Airwheel 73.26 Wh spare lithium battery pack" />
+        </div>
+        <div class="body">
+          <h3>Spare battery</h3>
+          <p class="one">The same 73.26 Wh modular pack used across the SE3 series — swap in a fresh one instead of waiting to charge.</p>
+          <dl class="spec">
+            <div><dt>Model</dt><dd>SE3-10S-W73</dd></div>
+            <div><dt>Capacity</dt><dd>73.26 Wh · 37 V · 1,980 mAh</dd></div>
+            <div><dt>Input</dt><dd>DC 37 V · 1.5 A</dd></div>
+            <div><dt>Output</dt><dd>DC 5 V · 1 A (USB) + DC 37 V</dd></div>
+            <div><dt>Dimensions</dt><dd>143 × 72 × 40 mm</dd></div>
+            <div><dt>Weight</dt><dd>≈ 583 g</dd></div>
+            <div><dt>Charge time</dt><dd>≈ 2 h</dd></div>
+            <div><dt>Compatibility</dt><dd>SE3S X · SE3SXD · SE3S · SE3SL / SE3SL+ · SE3miniT · SE3T</dd></div>
+            <div><dt>Certification</dt><dd>UN38.3 · CE · RoHS · MSDS</dd></div>
+            <div><dt>Cycles</dt><dd>800+ charge cycles</dd></div>
+          </dl>
+          <div class="cta-row">
+            <a class="wa" href="https://wa.me/8618915830230?text=Hello%20Airwheel%2C%20I%20am%20interested%20in%20the%20spare%2073.26%20Wh%20battery%20for%20the%20SE3%20series.%20Please%20send%20me%20the%20quotation%20and%20compatibility%20details." target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.4A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.8.8.8-2.7-.2-.3A8 8 0 1 1 12 20zm4.6-5.9c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.6-.7c.1-.2.1-.3 0-.5l-.7-1.7c-.2-.4-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.6 2.7.6a2.7 2.7 0 0 0 1.8-1.3c.2-.5.2-1 .1-1.1z"/></svg>
+              Inquire about the spare battery
+            </a>
+            <span class="hint">Opens WhatsApp with your message ready</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ COMPARE ============ -->
+  <section class="band tight" id="compare">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <p class="kicker">Side by side</p>
+        <h2>Which Airwheel<br />is the right one?</h2>
+      </div>
+
+      <div class="scroll-x rv">
+        <table>
+          <thead>
+            <tr>
+              <th>Model</th><th>Type</th><th>Capacity</th><th>Dimensions</th><th>Weight</th>
+              <th>Max load</th><th>Top speed</th><th>Battery</th><th>Cabin carry-on</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th>SE3S X</th><td class="hl">Rideable · flagship</td><td>≈ 20 L</td><td>530×360×236 mm</td><td>≈ 6.6 kg</td><td>95 kg</td><td>9.9 km/h</td><td>73.26 Wh · detachable</td><td>Yes*</td>
+            </tr>
+            <tr>
+              <th>SE3SXD</th><td class="hl">AI rideable · auto-extend</td><td>20 L</td><td>530×360×236 mm</td><td>≈ 6.8 kg</td><td>95 kg</td><td>9.9 km/h</td><td>73.26 Wh · detachable</td><td>Yes*</td>
+            </tr>
+            <tr>
+              <th>SE3SL+</th><td class="hl">Rideable · lightweight</td><td>20 L</td><td>530×360×236 mm</td><td>≈ 6.6 kg</td><td>95 kg</td><td>9.9 km/h</td><td>73.26 Wh · detachable</td><td>Yes*</td>
+            </tr>
+            <tr>
+              <th>SE3SL</th><td class="hl">Rideable</td><td>20 L</td><td>530×360×236 mm</td><td>≈ 6.8 kg</td><td>95 kg</td><td>9.9 km/h</td><td>73.26 Wh · detachable</td><td>Yes*</td>
+            </tr>
+            <tr>
+              <th>SE3S</th><td class="hl">Rideable · classic</td><td>20 L</td><td>550×360×240 mm</td><td>≈ 8.1 kg</td><td>110 kg</td><td>13 km/h</td><td>73.26 Wh · detachable</td><td>Yes*</td>
+            </tr>
+            <tr>
+              <th>SE3miniT</th><td class="hl">Rideable · compact</td><td>26 L</td><td>385×250×575 mm</td><td>6 kg</td><td>110 kg</td><td>8 km/h</td><td>73.26 Wh · detachable</td><td>Yes*</td>
+            </tr>
+            <tr>
+              <th>SE3T</th><td class="hl">Rideable · 48 L, two riders</td><td>48 L</td><td>520×270×605 mm</td><td>9 kg</td><td>110 kg</td><td>13 km/h</td><td>73.26 Wh · detachable</td><td>—</td>
+            </tr>
+            <tr>
+              <th>SQ3S</th><td class="hl">Kids ride-on</td><td>20 L</td><td>422×235×475 mm</td><td>≈ 4.8 kg</td><td>40 kg</td><td>6.5 km/h</td><td>51.8 Wh · detachable</td><td>Yes*</td>
+            </tr>
+            <tr>
+              <th>SQ3</th><td class="hl">Kids ride-on</td><td>15 L</td><td>465×265×420 mm</td><td>4.5 kg</td><td>40 kg</td><td>5 km/h</td><td>51.8 Wh · detachable</td><td>—</td>
+            </tr>
+            <tr>
+              <th>Spare battery</th><td class="hl">Accessory</td><td>—</td><td>143×72×40 mm</td><td>≈ 583 g</td><td>—</td><td>—</td><td>73.26 Wh</td><td>—</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="swipe-hint">
+        <svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
+        Swipe to compare · *always confirm your airline's battery and cabin rules
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ CATALOGUE ============ -->
+  <section class="band" id="catalogue">
+    <div class="wrap">
+      <div class="cat rv">
+        <div class="cover">
+          <img src="./assets/se3sx-hero.png" alt="Airwheel SE3S X smart rideable suitcase in silver with neon yellow wheel rings" />
+          <span class="stamp">Catalogue · 2026 / 27</span>
+        </div>
+        <div class="txt">
+          <p class="eyebrow">Product catalogue</p>
+          <h2>The full range, page by page.</h2>
+          <p>Our 2026 / 27 English catalogue: every model spec sheet, the side-by-side comparison and the contact details — in one PDF you can forward to your team or print for a buyer meeting.</p>
+          <ul>
+            <li>SE3S X, SE3SXD, SE3SL+, SE3SL, SE3S, SE3miniT, SE3T, SQ3S, SQ3 and the spare battery</li>
+            <li>Full specification table for each model plus a one-page comparison spread</li>
+            <li>Why Airwheel: ride, extension, cabin size, battery, APP, TSA lock and 36 design awards</li>
+          </ul>
+          <p class="meta">PDF · 14 pages · 1.7 MB · English</p>
+          <div class="btns">
+            <a class="pill" href="./assets/catalogue.pdf" target="_blank" rel="noopener">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 21h16"/></svg>
+              Download catalogue (PDF)
+            </a>
+            <a class="pill ghost" href="#models">Browse the models</a>
+            <a class="pill ghost" href="https://wa.me/8618915830230?text=Hello%20Airwheel%2C%20I%20have%20seen%20your%20product%20catalogue.%20Please%20send%20me%20the%20latest%20English%20catalogue%20and%20your%20quotation%20for%20the%20models%20I%20am%20interested%20in." target="_blank" rel="noopener">Ask on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="band tight" id="contact">
+    <div class="wrap">
+      <div class="contact rv">
+        <div>
+          <p class="role">Sales Manager</p>
+          <p class="name">Wel Zhuang</p>
+          <p class="co">Changzhou Airwheel Technology Co., Ltd.<br />Changzhou, Jiangsu, China</p>
+          <a class="pill" href="https://wa.me/8618915830230?text=Hello%20Airwheel%2C%20I%20would%20like%20to%20know%20more%20about%20your%20smart%20rideable%20luggage." target="_blank" rel="noopener">Chat on WhatsApp</a>
+        </div>
+
+        <div class="cgrid">
+          <a class="crow" href="tel:+8618915830230">
+            <span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
+            <span><span class="k">Phone / WhatsApp</span><br /><span class="v">+86 189 1583 0230</span></span>
+          </a>
+
+          <a class="crow" href="mailto:sales-2@airwheel.net?subject=Inquiry%20%E2%80%94%20Airwheel%20Smart%20Rideable%20Luggage&body=Hello%20Wel%2C%0A%0AI%20am%20interested%20in%3A%0A%0ACompany%3A%0ACountry%3A%0AQuantity%3A%0A%0AThank%20you.">
+            <span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg></span>
+            <span><span class="k">Email</span><br /><span class="v">sales-2@airwheel.net</span></span>
+          </a>
+
+          <a class="crow" href="https://www.airwheel.com" target="_blank" rel="noopener">
+            <span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18z"/></svg></span>
+            <span><span class="k">Website</span><br /><span class="v">www.airwheel.com</span></span>
+          </a>
+
+          <a class="crow wa-line" href="https://wa.me/8618915830230?text=Hello%20Airwheel%2C%20I%20would%20like%20to%20know%20more%20about%20your%20smart%20rideable%20luggage." target="_blank" rel="noopener">
+            <span class="ci"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.4A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.8.8.8-2.7-.2-.3A8 8 0 1 1 12 20zm4.6-5.9c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.6-.7c.1-.2.1-.3 0-.5l-.7-1.7c-.2-.4-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.6 2.7.6a2.7 2.7 0 0 0 1.8-1.3c.2-.5.2-1 .1-1.1z"/></svg></span>
+            <span><span class="k">WhatsApp</span><br /><span class="v">+86 189 1583 0230 · Open chat</span></span>
+          </a>
+
+          <div class="qr-row">
+            <a class="qrcard wa-qr" href="https://wa.me/8618915830230?text=Hello%20Airwheel%2C%20I%20would%20like%20to%20know%20more%20about%20your%20smart%20rideable%20luggage." target="_blank" rel="noopener" aria-label="Open a WhatsApp chat with Wel Zhuang">
+              <span class="qr-box"><img src="./assets/qr-whatsapp.png" alt="WhatsApp QR code — chat with Wel Zhuang on +86 189 1583 0230" width="230" height="230" /></span>
+              <span>
+                <span class="k">WhatsApp</span>
+                <span class="v">Scan or tap to chat</span>
+                <span class="qr-hint">+86 189 1583 0230</span>
+              </span>
+            </a>
+            <a class="qrcard wx-qr" href="./assets/qr-wechat.png" target="_blank" rel="noopener" aria-label="Open the WeChat QR code of Wel Zhuang">
+              <span class="qr-box"><img src="./assets/qr-wechat.png" alt="WeChat QR code — add Wel Zhuang, Changzhou Airwheel Technology" width="230" height="230" /></span>
+              <span>
+                <span class="k">WeChat</span>
+                <span class="v">Scan to add Wel Zhuang</span>
+                <span class="qr-hint">Tap the code to enlarge</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap frow">
+    <img class="flogo" src="./assets/logo-footer.png" alt="Airwheel" width="750" height="137" />
+    <span>© 2026 Changzhou Airwheel Technology Co., Ltd. · Specifications are published Airwheel figures and may change without notice.</span>
+  </div>
+</footer>
+
+<a class="sticky-wa" href="https://wa.me/8618915830230?text=Hello%20Airwheel%2C%20I%20would%20like%20to%20know%20more%20about%20your%20smart%20rideable%20luggage." target="_blank" rel="noopener" aria-label="Chat with Airwheel on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.4A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.8.8.8-2.7-.2-.3A8 8 0 1 1 12 20zm4.6-5.9c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.6-.7c.1-.2.1-.3 0-.5l-.7-1.7c-.2-.4-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.6 2.7.6a2.7 2.7 0 0 0 1.8-1.3c.2-.5.2-1 .1-1.1z"/></svg>
+</a>
+
+<script>
+  // header state
+  var hdr = document.getElementById('hdr');
+  var onScroll = function(){
+    if (window.scrollY > 24) hdr.classList.add('solid');
+    else hdr.classList.remove('solid');
+  };
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  // video facade -> embed
+  var playBtn = document.getElementById('playBtn');
+  if (playBtn) {
+    playBtn.addEventListener('click', function(){
+      var frame = document.getElementById('videoFrame');
+      var iframe = document.createElement('iframe');
+      iframe.src = 'https://www.youtube.com/embed/MwK6kICoGNM?autoplay=1&rel=0&modestbranding=1&playsinline=1';
+      iframe.title = 'Airwheel SE3S X — Smart Rideable Luggage';
+      iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      iframe.allowFullscreen = true;
+      frame.innerHTML = '';
+      frame.appendChild(iframe);
+    });
+  }
+</script>
+</body>
+</html>
